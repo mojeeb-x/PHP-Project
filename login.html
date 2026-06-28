@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيتي مول - للأثاث الراقي</title>
+    <!-- ربط ملف التنسيق الذي سننشئه لاحقاً -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- الهيدر (Header) بصفين كما طلبت -->
+    <header class="main-header">
+        <!-- الصف العلوي: الشعار، البحث، والأدوات -->
+        <div class="header-top">
+            <!-- اليمين: الشعار واسم الموقع -->
+            <div class="logo-section">
+<img src="images/new logo.png" alt="شعار بيتي مول" class="logo-img" >
+                <!-- <h1 class="store-name">بيتي مول</h1> -->
+            </div>
+
+            <!-- المنتصف: شريط البحث (متطلب مصدر) -->
+            <div class="search-section">
+                <form action="products.html" method="GET" class="search-form">
+                    <input type="text" name="query" placeholder="ابحث عن قطع أثاث لبيتك...">
+                    <button type="submit">بحث</button>
+                </form>
+            </div>
+
+            <!-- اليسار: السلة، المفضلة، وتسجيل الدخول -->
+            <div class="user-tools">
+                <a href="wishlist.html" title="المفضلة">❤️</a>
+                <a href="cart.html" title="سلة التسوق">🛒</a>
+                <a href="login.html" title="تسجيل الدخول" class="login-link">
+                    <span class="user-icon">👤</span> تسجيل الدخول
+                </a>
+            </div>
+        </div>
+
+        <!-- الصف السفلي: روابط التنقل تحت الهيدر العلوي (Navigation) -->
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="cart.html">سلة التسوق</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+    <!-- حاوية مركزية لوضع الصندوق في منتصف الصفحة تماماً -->
+    <div class="auth-wrapper">
+        <div class="auth-box">
+            <div class="auth-header">
+                <h2>تسجيل الدخول</h2>
+                <p>مرحباً بك مجدداً في بيتي مول</p>
+            </div>
+            
+            <form action="login.php" method="POST" class="auth-form">
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">كلمة المرور</label>
+                    <input type="password" id="password" name="password" required placeholder="********">
+                </div>
+                
+                <button type="submit" class="btn-auth">دخول</button>
+            </form>
+            
+            <div class="auth-footer">
+                <span>ليس لديك حساب؟</span>
+                <a href="register.html">أنشئ حسابك الآن</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <!-- التذييل (Footer) موحد لجميع الصفحات -->
+    <footer class="main-footer">
+        <p>© 2025 بيتي مول - جميع الحقوق محفوظة | تصميم متجر أثاث متكامل</p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>

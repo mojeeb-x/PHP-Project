@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيتي مول - للأثاث الراقي</title>
+    <!-- ربط ملف التنسيق الذي سننشئه لاحقاً -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- الهيدر (Header) بصفين كما طلبت -->
+    <header class="main-header">
+        <!-- الصف العلوي: الشعار، البحث، والأدوات -->
+        <div class="header-top">
+            <!-- اليمين: الشعار واسم الموقع -->
+            <div class="logo-section">
+<img src="images/new logo.png" alt="شعار بيتي مول" class="logo-img" >
+                <!-- <h1 class="store-name">بيتي مول</h1> -->
+            </div>
+
+            <!-- المنتصف: شريط البحث (متطلب مصدر) -->
+            <div class="search-section">
+                <form action="products.html" method="GET" class="search-form">
+                    <input type="text" name="query" placeholder="ابحث عن قطع أثاث لبيتك...">
+                    <button type="submit">بحث</button>
+                </form>
+            </div>
+
+            <!-- اليسار: السلة، المفضلة، وتسجيل الدخول -->
+            <div class="user-tools">
+                <a href="wishlist.html" title="المفضلة">❤️</a>
+                <a href="cart.html" title="سلة التسوق">🛒</a>
+                <a href="login.html" title="تسجيل الدخول" class="login-link">
+                    <span class="user-icon">👤</span> تسجيل الدخول
+                </a>
+            </div>
+        </div>
+
+        <!-- الصف السفلي: روابط التنقل تحت الهيدر العلوي (Navigation) -->
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="cart.html">سلة التسوق</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+        
+    <main class="container">
+        <h2 class="page-title">تواصل معنا</h2>
+        
+        <div class="contact-container">
+            <!-- نموذج المراسلة (متطلب مصدر 11) -->
+            <section class="contact-form-section">
+                <h3>أرسل لنا رسالة</h3>
+                <p>يسعدنا سماع استفساراتكم واقتراحاتكم لتطوير خدماتنا.</p>
+                <form action="contact_process.php" method="POST" class="main-contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="الاسم الكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <!-- قائمة المنسدلة للموضوع (متطلب مصدر 11) -->
+                        <select name="subject" required>
+                            <option value="">اختر موضوع الرسالة</option>
+                            <option value="Inquiry">استفسار عن منتج</option>
+                            <option value="Complaint">تقديم شكوى</option>
+                            <option value="Suggestion">اقتراح</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="6" placeholder="اكتب رسالتك هنا..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-send-message">إرسال الرسالة الآن</button>
+                </form>
+            </section>
+
+            <!-- معلومات التواصل الثابتة (متطلب مصدر 11) -->
+            <section class="contact-info-section">
+                <div class="info-card">
+                    <h3>معلومات التواصل</h3>
+                    <div class="info-item">
+                        <span class="icon">📍</span>
+                        <p><strong>العنوان:</strong> غزة - شارع عمر المختار، فلسطين</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">📞</span>
+                        <p><strong>الهاتف:</strong> 9705XXXXXXXX+</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">✉️</span>
+                        <p><strong>البريد الإلكتروني:</strong> support@beitymall.ps</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="icon">⏰</span>
+                        <p><strong>ساعات العمل:</strong> السبت - الخميس: 9ص - 9م</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+                <!-- التذييل (Footer) موحد لجميع الصفحات -->
+    <footer class="main-footer">
+        <p>© 2025 بيتي مول - جميع الحقوق محفوظة | تصميم متجر أثاث متكامل</p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>

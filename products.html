@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيتي مول - للأثاث الراقي</title>
+    <!-- ربط ملف التنسيق الذي سننشئه لاحقاً -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- الهيدر (Header) بصفين كما طلبت -->
+    <header class="main-header">
+        <!-- الصف العلوي: الشعار، البحث، والأدوات -->
+        <div class="header-top">
+            <!-- اليمين: الشعار واسم الموقع -->
+            <div class="logo-section">
+<img src="images/new logo.png" alt="شعار بيتي مول" class="logo-img" >
+                <!-- <h1 class="store-name">بيتي مول</h1> -->
+            </div>
+
+            <!-- المنتصف: شريط البحث (متطلب مصدر) -->
+            <div class="search-section">
+                <form action="products.html" method="GET" class="search-form">
+                    <input type="text" name="query" placeholder="ابحث عن قطع أثاث لبيتك...">
+                    <button type="submit">بحث</button>
+                </form>
+            </div>
+
+            <!-- اليسار: السلة، المفضلة، وتسجيل الدخول -->
+            <div class="user-tools">
+                <a href="wishlist.html" title="المفضلة">❤️</a>
+                <a href="cart.html" title="سلة التسوق">🛒</a>
+                <a href="login.html" title="تسجيل الدخول" class="login-link">
+                    <span class="user-icon">👤</span> تسجيل الدخول
+                </a>
+            </div>
+        </div>
+
+        <!-- الصف السفلي: روابط التنقل تحت الهيدر العلوي (Navigation) -->
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="cart.html">سلة التسوق</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+<!-- صفحة عرض كافة المنتجات -->
+<main class="container">
+    <section class="filters-container">
+        <h2 class="page-title">اكتشف مجموعتنا المميزة</h2>
+        <form action="products.php" method="GET" class="filter-bar">
+            <div class="filter-group">
+            <!-- التصفية حسب الفئة (متطلب مصدر) -->
+            <label>تصفية حسب:</label>
+            <select name="category">
+                <option value="">كل الفئات</option>
+                <option value="1">غرف نوم</option>
+                <option value="2">غرف معيشة</option>
+                <option value="3">مكتب</option>
+                <option value="4">طاولة طعام</option>
+                <option value="5">كنب</option>
+                <option value="6">طاولة قهوة</option>
+                <option value="7">جزامة</option>
+            </select>
+            </div>
+            
+                <div class="filter-group">
+                <label>ترتيب حسب:</label>
+
+            <!-- الفرز حسب السعر (متطلب مصدر) -->
+            <select name="sort">
+                <option value="low_high">السعر: من الأقل للأعلى</option>
+                <option value="high_low">السعر: من الأعلى للأقل</option>
+            </select>
+                </div>
+            <button type="submit" class="btn-filter">تطبيق</button>
+        </form>
+    </section>
+
+    <section class="product-grid">
+        <!-- نموذج لبطاقة منتج (تكرر 6 مرات) -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/images.jpeg" alt="منتج">
+            </div>
+            <div class="product-info">
+            <span class="category-tag">طاولة قهوة خشبية </span>
+            <h3>طاولة قهوة خشبية  </h3>
+            <p class="price">400 ₪</p>
+            <div class="card-actions">
+                <a href="product-detail.html?id=1" class="btn-view">التفاصيل</a>
+                <button class="add-to-cart">🛒اضافة </button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card">
+            <div class="product-image">
+                <img src="images/صور كنب مودرن.jpg" alt="منتج">
+            </div>
+            <div class="product-info">
+            <span class="category-tag">غرفة معيشة </span>
+            <h3>كنب مودرن </h3>
+            <p class="price">6000 ₪</p>
+            <div class="card-actions">
+                <a href="product-detail.html?id=1" class="btn-view">التفاصيل</a>
+                <button class="add-to-cart">🛒اضافة </button>
+            </div>
+        </div>
+    </div>
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/images (1).jpeg" alt="منتج">
+            </div>
+            <div class="product-info">
+            <span class="category-tag">غرفة نوم</span>
+            <h3>خزانة</h3>
+            <p class="price">1000 ₪</p>
+            <div class="card-actions">
+                <a href="product-detail.html?id=1" class="btn-view">التفاصيل</a>
+                <button class="add-to-cart">🛒اضافة </button>
+            </div>
+        </div>
+    </div>
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/مكتب.webp" alt="منتج">
+            </div>
+            <div class="product-info">
+            <span class="category-tag">غرفة مكتبية</span>
+            <h3>مكتب</h3>
+            <p class="price">900 ₪</p>
+            <div class="card-actions">
+                <a href="product-detail.html?id=1" class="btn-view">التفاصيل</a>
+                <button class="add-to-cart">🛒اضافة </button>
+            </div>
+        </div>
+    </div>
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/سرير مزدوج.webp" alt="منتج">
+            </div>
+            <div class="product-info">
+            <span class="category-tag">غرفة نوم</span>
+            <h3>سرير مزدوج</h3>
+            <p class="price">2000 ₪</p>
+            <div class="card-actions">
+                <a href="product-detail.html?id=1" class="btn-view">التفاصيل</a>
+                <button class="add-to-cart">🛒اضافة </button>
+            </div>
+        </div>
+    </div>
+    <div class="product-card">
+            <div class="product-image">
+                <img src="images/كورنر.jpeg" alt="منتج">
+            </div>
+            <div class="product-info">
+            <span class="category-tag">غرفة معيشة</span>
+            <h3>كنب كورنر</h3>
+            <p class="price">4000 ₪</p>
+            <div class="card-actions">
+                <a href="product-detail.html?id=1" class="btn-view">التفاصيل</a>
+                <button class="add-to-cart">🛒اضافة </button>
+            </div>
+        </div>
+    </div>
+    
+    
+    </section>
+</main>
+    <!-- التذييل (Footer) موحد لجميع الصفحات -->
+    <footer class="main-footer">
+        <p>© 2025 بيتي مول - جميع الحقوق محفوظة | تصميم متجر أثاث متكامل</p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>

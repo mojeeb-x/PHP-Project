@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيتي مول - للأثاث الراقي</title>
+    <!-- ربط ملف التنسيق الذي سننشئه لاحقاً -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- الهيدر (Header) بصفين كما طلبت -->
+    <header class="main-header">
+        <!-- الصف العلوي: الشعار، البحث، والأدوات -->
+        <div class="header-top">
+            <!-- اليمين: الشعار واسم الموقع -->
+            <div class="logo-section">
+<img src="images/new logo.png" alt="شعار بيتي مول" class="logo-img" >
+                <!-- <h1 class="store-name">بيتي مول</h1> -->
+            </div>
+
+            <!-- المنتصف: شريط البحث (متطلب مصدر) -->
+            <div class="search-section">
+                <form action="products.html" method="GET" class="search-form">
+                    <input type="text" name="query" placeholder="ابحث عن قطع أثاث لبيتك...">
+                    <button type="submit">بحث</button>
+                </form>
+            </div>
+
+            <!-- اليسار: السلة، المفضلة، وتسجيل الدخول -->
+            <div class="user-tools">
+                <a href="wishlist.html" title="المفضلة">❤️</a>
+                <a href="cart.html" title="سلة التسوق">🛒</a>
+                <a href="login.html" title="تسجيل الدخول" class="login-link">
+                    <span class="user-icon">👤</span> تسجيل الدخول
+                </a>
+            </div>
+        </div>
+
+        <!-- الصف السفلي: روابط التنقل تحت الهيدر العلوي (Navigation) -->
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="cart.html">سلة التسوق</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<!-- قسم الـ Hero المحدث بصورة كبيرة [المصدر 31] -->
+<section class="hero-large">
+    <div class="container hero-flex">
+        <!-- النصوص على جهة اليمين -->
+        <div class="hero-text">
+            <h2>حوّل منزلك إلى تحفة فنية</h2>
+            <p>أرقى تشكيلات الأثاث العصري والكلاسيكي بأسعار تنافسية. جودة مضمونة وتوصيل سريع لكل قطعة تختارها لبيتك.</p>
+            <a href="products.html" class="cta-button">تسوق المنتجات الآن ←</a>
+        </div>
+            <div class="hero">
+                <img src="images/صورة_متجري.png" alt="Baiti Mall" class="hero-image">
+        
+            </div>
+    </div>
+</section>
+
+<!-- قسم المنتجات المميزة (6 منتجات حسب طلبك) -->
+<section class="featured-products container">
+    <div class="section-header">
+        <h2 class="section-title">منتجات مميزة</h2>
+        <a href="products.html" class="view-all">عرض الكل ←</a>
+    </div>
+
+    <div class="product-grid">
+        <!-- سيتم تكرار هذه البطاقة 6 مرات -->
+        <!-- المنتج 1 -->
+        <div class="product-card">
+            <img src="images/كنب ملكي.jpeg" alt="كنبة مودرن">
+            <div class="product-info">
+                <h3>طقم كنب ملكي</h3>
+                <p class="price">3,500 ₪</p>
+                <button class="add-to-cart">أضف إلى السلة 🛒</button>
+            </div>
+        </div>
+        <!-- المنتج 2 -->
+        <div class="product-card">
+            <img src="images/طاولة طعام.jpeg" alt="طاولة طعام">
+            <div class="product-info">
+                <h3>طاولة طعام خشب</h3>
+                <p class="price">1,200 ₪</p>
+                <button class="add-to-cart">أضف إلى السلة 🛒</button>
+            </div>
+        </div>
+        <!-- المنتج 3 -->
+        <div class="product-card">
+            <img src="images/سرير مزدوج.webp" alt="سرير">
+            <div class="product-info">
+                <h3>سرير نوم مزدوج</h3>
+                <p class="price">2,800 ₪</p>
+                <button class="add-to-cart">أضف إلى السلة 🛒</button>
+            </div>
+        </div>
+        <!-- المنتج 4 -->
+        <div class="product-card">
+            <img src="images/خزانة.jpeg" alt="خزانة">
+            <div class="product-info">
+                <h3>خزانة ملابس فاخرة</h3>
+                <p class="price">1,950 ₪</p>
+                <button class="add-to-cart">أضف إلى السلة 🛒</button>
+            </div>
+        </div>
+        <!-- المنتج 5 -->
+        <div class="product-card">
+            <img src="images/كرسي استرخاء.webp" alt="كرسي">
+            <div class="product-info">
+                <h3>كرسي استرخاء مخمل</h3>
+                <p class="price">450 ₪</p>
+                <button class="add-to-cart">أضف إلى السلة 🛒</button>
+            </div>
+        </div>
+        <!-- المنتج 6 -->
+        <div class="product-card">
+            <img src="images/مكتب.webp" alt="مكتب">
+            <div class="product-info">
+                <h3>مكتب خشبي كلاسيك</h3>
+                <p class="price">850 ₪</p>
+                <button class="add-to-cart">أضف إلى السلة 🛒</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- التذييل (Footer) موحد لجميع الصفحات -->
+    <footer class="main-footer">
+        <p>© 2025 بيتي مول - جميع الحقوق محفوظة | تصميم متجر أثاث متكامل</p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>

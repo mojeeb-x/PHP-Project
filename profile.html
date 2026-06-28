@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيتي مول - للأثاث الراقي</title>
+    <!-- ربط ملف التنسيق الذي سننشئه لاحقاً -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- الهيدر (Header) بصفين كما طلبت -->
+    <header class="main-header">
+        <!-- الصف العلوي: الشعار، البحث، والأدوات -->
+        <div class="header-top">
+            <!-- اليمين: الشعار واسم الموقع -->
+            <div class="logo-section">
+<img src="images/new logo.png" alt="شعار بيتي مول" class="logo-img" >
+                <!-- <h1 class="store-name">بيتي مول</h1> -->
+            </div>
+
+            <!-- المنتصف: شريط البحث (متطلب مصدر) -->
+            <div class="search-section">
+                <form action="products.html" method="GET" class="search-form">
+                    <input type="text" name="query" placeholder="ابحث عن قطع أثاث لبيتك...">
+                    <button type="submit">بحث</button>
+                </form>
+            </div>
+
+            <!-- اليسار: السلة، المفضلة، وتسجيل الدخول -->
+            <div class="user-tools">
+                <a href="wishlist.html" title="المفضلة">❤️</a>
+                <a href="cart.html" title="سلة التسوق">🛒</a>
+                <a href="login.html" title="تسجيل الدخول" class="login-link">
+                    <span class="user-icon">👤</span> تسجيل الدخول
+                </a>
+            </div>
+        </div>
+
+        <!-- الصف السفلي: روابط التنقل تحت الهيدر العلوي (Navigation) -->
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="cart.html">سلة التسوق</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container profile-page">
+        <h2 class="page-title">إدارة الحساب</h2>
+
+        <div class="profile-grid">
+            <!-- القسم الأول: تعديل بيانات المستخدم (متطلب مصدر 12) -->
+            <section class="user-info-section">
+                <div class="card">
+                    <h3>بياناتي الشخصية</h3>
+                    <form action="update_profile.php" method="POST" class="profile-form">
+                        <div class="form-group">
+                            <label>الاسم الكامل</label>
+                            <input type="text" name="full_name" value="أحمد محمد" required>
+                        </div>
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" name="email" value="ahmed@example.com" readonly>
+                            <small>لا يمكن تغيير البريد الإلكتروني</small>
+                        </div>
+                        <div class="form-group">
+                            <label>رقم الهاتف</label>
+                            <input type="text" name="phone" value="059XXXXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label>عنوان التوصيل</label>
+                            <textarea name="address" rows="3">غزة، شارع الرمال</textarea>
+                        </div>
+                        <button type="submit" class="btn-update">تحديث البيانات</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- القسم الثاني: سجل الطلبات (متطلب مصدر 12، 13) -->
+            <section class="order-history-section">
+                <div class="card">
+                    <h3>سجل الطلبات</h3>
+                    <table class="orders-table">
+                        <thead>
+                            <tr>
+                                <th>رقم الطلب</th>
+                                <th>التاريخ</th>
+                                <th>الإجمالي</th>
+                                <th>الحالة</th>
+                                <th>تفاصيل</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- سيتم جلب هذه البيانات من جدول orders [المصدر 5] -->
+                            <tr>
+                                <td>#1005</td>
+                                <td>2026-06-01</td>
+                                <td>4,060 ₪</td>
+                                <td><span class="status-shipped">تم الشحن</span></td>
+                                <td><a href="order-details.html?id=1005" class="view-link">عرض</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+    <!-- التذييل (Footer) موحد لجميع الصفحات -->
+    <footer class="main-footer">
+        <p>© 2025 بيتي مول - جميع الحقوق محفوظة | تصميم متجر أثاث متكامل</p>
+    </footer>
+
+    <!-- ربط ملف الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
